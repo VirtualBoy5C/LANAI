@@ -8,5 +8,7 @@
   "item.lanai.number_six": "Objeto con el número 6",
   "item.lanai.number_seven": "Objeto con el número 7",
   "item.lanai.number_eight": "Objeto con el número 8",
-  "item.lanai.number_nine": "Objeto con el número 9"
+  "item.lanai.number_nine": "Objeto con el número 9",
+
+  "creativetab.numbers_tab": "Pestaña de los objetos con números"
 }

@@ -12,6 +12,7 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import net.vb5c.lanai.items.ModCreativeModeTabs;
 import net.vb5c.lanai.items.ModItems;
 import org.slf4j.Logger;
 
@@ -28,12 +29,11 @@ public class LANAI {
 
         IEventBus modEventBus = context.getModEventBus();
 
-        modEventBus.addListener(this::commonSetup);
-
         ModItems.registerItems(modEventBus);
+        ModCreativeModeTabs.registerTabs(modEventBus);
 
+        modEventBus.addListener(this::commonSetup);
         MinecraftForge.EVENT_BUS.register(this);
-
         modEventBus.addListener(this::addCreative);
 
     }

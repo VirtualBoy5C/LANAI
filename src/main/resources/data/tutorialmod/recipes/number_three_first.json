@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBW",
+    "WBW",
+    "BBW"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:black_stained_glass_pane"
+    },
+    "W": {
+      "item": "minecraft:white_stained_glass_pane"
+    }
+  },
+  "result": {
+    "item": "lanai:number_three"
+  }
+}
