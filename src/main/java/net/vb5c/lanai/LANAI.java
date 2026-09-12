@@ -12,11 +12,11 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import net.vb5c.lanai.items.LetterItems;
 import net.vb5c.lanai.items.ModCreativeModeTabs;
-import net.vb5c.lanai.items.ModItems;
+import net.vb5c.lanai.items.NumberItems;
 import org.slf4j.Logger;
 
-// The value here should match an entry in the META-INF/mods.toml file
 @Mod(LANAI.MOD_ID)
 public class LANAI {
 
@@ -29,7 +29,8 @@ public class LANAI {
 
         IEventBus modEventBus = context.getModEventBus();
 
-        ModItems.registerItems(modEventBus);
+        NumberItems.registerItems(modEventBus);
+        LetterItems.registerItems(modEventBus);
         ModCreativeModeTabs.registerTabs(modEventBus);
 
         modEventBus.addListener(this::commonSetup);
@@ -43,21 +44,6 @@ public class LANAI {
     }
 
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-
-        if ( event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
-
-            event.accept(ModItems.Number_0);
-            event.accept(ModItems.Number_1);
-            event.accept(ModItems.Number_2);
-            event.accept(ModItems.Number_3);
-            event.accept(ModItems.Number_4);
-            event.accept(ModItems.Number_5);
-            event.accept(ModItems.Number_6);
-            event.accept(ModItems.Number_7);
-            event.accept(ModItems.Number_8);
-            event.accept(ModItems.Number_9);
-
-        }
 
     }
 

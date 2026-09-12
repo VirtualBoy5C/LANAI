@@ -15,13 +15,19 @@ public class ModCreativeModeTabs {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MOD_TAB =
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, LANAI.MOD_ID);
 
-    public static final RegistryObject<CreativeModeTab> Numbers_Tab = CREATIVE_MOD_TAB.register("numbers_tab",
+    public static final RegistryObject<CreativeModeTab> Numbers_Tab = CREATIVE_MOD_TAB.register("mod_tab",
             () -> CreativeModeTab.builder()
-                    .icon( () -> new ItemStack( ModItems.Number_0.get() ) )
-                    .title( Component.translatable("creativetab.tutorial_tab") )
+                    .icon( () -> new ItemStack( NumberItems.Number_0.get() ) )
+                    .title( Component.translatable("creativetab.mod_tab") )
                     .displayItems( (pParameters, pOutput) -> {
 
-                        for( RegistryObject<Item> item : ModItems.ITEMS.getEntries() ) {
+                        for( RegistryObject<Item> item : NumberItems.ITEMS.getEntries() ) {
+
+                            pOutput.accept( item.get() );
+
+                        }
+
+                        for( RegistryObject<Item> item : LetterItems.ITEMS.getEntries() ) {
 
                             pOutput.accept( item.get() );
 
