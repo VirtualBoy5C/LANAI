@@ -4,7 +4,7 @@ Release 1.0.0:
 
 -Number Items instances and their implement to minecraft.
 
--Number Item's lang, models & textures files and folders.
+-Number Item's lang, models \& textures files and folders.
 
 
 
@@ -24,7 +24,15 @@ Release 1.1.0a:
 
 -Letter Items instances and their implement to minecraft.
 
--Letter Item's lang, models & textures files and folders.
+-Letter Item's lang, models \& textures files and folders.
+
+
+
+Release 1.1.0b:
+
+·Added:
+
+-Letter Items crafts.
 
 
 ·Changed:
@@ -34,6 +42,7 @@ Release 1.1.0a:
 
 
 
-Note that only the future 1.1.0b and 1.2.0 release versions will be published to the mod page,
-to comply with curseforge moderation terms (the fair play rule), and by the way, so users don't
-download LANAI versions, which don't have what even the mod name claims to have.
+Note that only the 1.1.0b release version will be published to the mod page,
+to comply with curseforge moderation terms (the fair play rule), and also,
+so players don't download versions lacking of basic content.
+

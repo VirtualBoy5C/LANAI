@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "GGG",
+    "GWW"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gray_stained_glass_pane"
+    },
+    "W": {
+      "item": "minecraft:white_stained_glass_pane"
+    }
+  },
+  "result": {
+    "item": "lanai:letter_f"
+  }
+}
